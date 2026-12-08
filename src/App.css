@@ -1,0 +1,80 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #df7375;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 70px);
+  gap: 5px;
+}
+
+.cell {
+  width: 70px;
+  height: 70px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.x-cell {
+  color: red;
+}
+
+.o-cell {
+  color: #168bff;
+}
+.winning-cell {
+  background-color: #b8f5c5;
+  border: 2px solid green;
+}
+
+.scores {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.score-card {
+  background-color: white;
+  padding: 10px 25px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 80px;
+}
+
+.score-card p {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+.actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.actions button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.actions button:first-child {
+  background-color: #2878e8;
+  color: white;
+}
+
+.actions button:last-child {
+  background-color: white;
+  color: #333;
+}
