@@ -101,8 +101,7 @@ function resetAll() {
         </div>
 
         <div className="score-card">
-          <h3>Draws</h3>
-          <p>{scores.draws}</p>
+          <p>Draws: {scores.draws}</p>
         </div>
 
         <div className="score-card">
